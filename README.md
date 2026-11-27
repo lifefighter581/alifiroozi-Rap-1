@@ -48,6 +48,6 @@ pass away
 keep up
 assessment
 brother
-seven
+
 hundred
 regime

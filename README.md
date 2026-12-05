@@ -45,7 +45,6 @@ git push origin main.
 
 
 pass away
-keep up
 assessment
 republic
 democrat

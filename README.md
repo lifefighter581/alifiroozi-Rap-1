@@ -49,4 +49,4 @@ assessment
 republic
 strategy
 timing
-
+dollar

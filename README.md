@@ -44,7 +44,6 @@ git push origin main.
 
 
 
-pass away
 assessment
 republic
 strategy

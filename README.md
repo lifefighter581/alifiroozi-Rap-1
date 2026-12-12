@@ -45,7 +45,7 @@ git push origin main.
 
 
 assessment
-republic
+
 strategy
 timing
 dollar

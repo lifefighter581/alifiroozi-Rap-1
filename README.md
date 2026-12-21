@@ -44,7 +44,7 @@ git push origin main.
 
 
 bingo
-assessment
+
 creation
 strategy
 goals

@@ -44,7 +44,7 @@ git push origin main.
 
 
 counter
-homeland
+
 christmas
 strategy
 goals

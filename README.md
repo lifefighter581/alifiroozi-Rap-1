@@ -45,7 +45,7 @@ git push origin main.
 
 counter
 
-christmas
+
 strategy
 goals
 champion
